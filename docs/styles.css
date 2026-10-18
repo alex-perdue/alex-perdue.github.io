@@ -1,22 +1,22 @@
 /* css styles */
-.navbar{background-color: #c22222 !important}
+.navbar{background-color: #8f1d22 !important}
 
 .navbar a{
   color: white !important;
 }
 
 .content a{
-  color: #E3242B !important;
+  color: #8f1d22 !important;
 }
 
 summary{
-  color: #c22222 !important;
+  color: #8f1d22 !important;
   cursor: pointer;
   font-weight: bold;
 }
 
 figcaption{
-  color: #E3242B !important
+  color: #8f1d22 !important
 }
 
 @font-face{

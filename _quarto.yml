@@ -23,13 +23,13 @@ format:
     include-in-header:
       - text: |
           <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
-    title-block-banner: '#c22222'
+    title-block-banner: '#8f1d22'
     title-block-banner-color: 'white' 
     theme:
       light: flatly
       dark: darkly
     mainfont: 'Mona Sans'
-    linkcolor: '#c22222'
+    linkcolor: '#8f1d22'
     fontsize: 18px
     css: styles.css
     respect-user-color-scheme: true

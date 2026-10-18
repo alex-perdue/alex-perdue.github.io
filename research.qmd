@@ -36,7 +36,7 @@ Scholars of civil conflict have long sought to develop a unified theory of post-
 
 <summary>Works In Progress</summary>
 
-**Dissertation: *Standing Proud? On Responses to White Ethnonationalist Claimmaking***
+**Dissertation: The Paradox of Responses to White Ethnonationalist Claimmaking**
 
 While details are sparse at the moment (intentionally!), I am also in the process of collecting data and writing my dissertation. Engaging work across organizational political culture, contentious politics, political sociology, history, and plenty about white nationalism's history and present, I argue that the white nationalist movements can best be understood by the processes of community-building they engage in. Specifically, I argue, or rather will argue, that the creation of discursive community is a first step in the creation of physical community and that it is the creation of *physical* community that raises the ire of the state.
 
@@ -58,9 +58,17 @@ In an intermediate stage of development but on hiatus due to the dissertation, t
 
 2.  Violence During Reconstruction
 
-In a very early stage of development and on hiatus due to the dissertation, this project will use data from Congressional and state-level committees that operated in the Southern United States from 1865 to 1877 to ask three broad questions about political violence that occurred during Reconstruction: what did they do? who did it and how they do it? and when did they do it? While at first admittedly simple, the goal here is to systematically document political violence during Reconstruction in a data-first fashion. In so doing, my goal is also to more implicitly unite the political science literature on Reconstruction with the historical literatures on mass violence, the Klan, and the red shirts. While again, very early, my intuition from working on Ghosts and some other early work on this has been that political science and history are perhaps missing something in not integrating the study of these individual attacks, particularly non-lethal attacks, into our understandings of political violence in the United States.
+In a very early stage of development and on hiatus due to the dissertation, this project will use data on violence collected from testimonies collected by Congressional and state-level committees that operated in the Southern United States from 1865 to 1877 to ask three broad questions about political violence that occurred during Reconstruction: what was done? who did it? when did they do it? While at first admittedly simple, the goal here is to systematically document political violence during Reconstruction in a data-first fashion. In so doing, my goal is also to more implicitly unite the political science literature on Reconstruction with the historical literatures on mass violence, the Klan, and the Red Shirts. While again, very early, my intuition from working on Ghosts and some other early work on this has been that political science and history are perhaps missing something in not integrating the study of these individual attacks, particularly non-lethal attacks, into our understandings of political violence in the United States.
 
 3.  "A Remonstrance Against Such Outrages": Open Fictions and the Klan Conspiracy
 
 In the earliest stage of development and also on hiatus due to the dissertation, this paper will drawing on later historiographic ideas of the first wave Ku Klux Klan as a conspiracy and ideas about coverups and lying in politics pioneered today, I intend to (eventually) explore the evolution of how the first wave Ku Klux Klan was discussed by contemporary Southern newspapers. Very up front: I know that there's a lot of variation in the specific ways Southern newspapers discussed the Klan and treated it. Some of that is a function of local conditions, but documentary evidence also points to consistent means, either dismissing it, tacitly supporting it, or lying about it. Why did Southern newspapers, and by extension their communities, lie about something that was claimed to be broadly supported? As a bigger picture question: why do consensus fictional views about politics change over time? And why do political fictions get used in the first place?
+
+4.  "But the war will not be ended": The American Protective League and the Second Wave Klan
+
+    ```{=html}
+    APL Membership Data Available <a href="mailto:aperdue2@binghamton.edu">Upon Request</a>
+    ```
+    
+I am also interested in organizational persistence. Another project that's at a really early stage of development but that is worth mentioning is this one, that seeks to understand why it is that the second Klan exploded in popularity. An early thought I have, rather informed by my understandings of other right-wing nationalist organizations, is that it may be that membership of a prior organization is predictive of later organization membership choices when ideas are similar and little stigma has been attached to the ideas espoused. I am going to use the historical records of the American Protective League and the Second Wave Klan–specifically utilizing newly transcribed individual-level membership data from ledgers digitized by the National Archives.
 </details>
