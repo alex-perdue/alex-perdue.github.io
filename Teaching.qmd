@@ -9,7 +9,7 @@ Below I discuss the courses I've taught and the courses I'm scheduled to teach t
 <table>
   <tr>
     <td style='width: 30%; padding-right: 20px;'>
-      <a href='https://www.dropbox.com/scl/fi/rkfya26y812ulyzndofb4/Spring-2027-The-Politics-of-Internal-Conflict.pdf?rlkey=0nmbl6km2tsvkb23liqnoq5hm&st=odbtoplm&dl=0'>
+      <a href='https://www.dropbox.com/scl/fi/rkfya26y812ulyzndofb4/Spring-2027-The-Politics-of-Internal-Conflict.pdf?rlkey=0nmbl6km2tsvkb23liqnoq5hm&st=01pxxtux&dl=0'>
         <img src='images/IC First Page.png' alt='Internal Conflict Title Page' style='width: 100%;'>
       </a>
     </td>
